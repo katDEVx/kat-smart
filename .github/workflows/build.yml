@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Dezarhiveaza
+        run: unzip -o -j files.zip && ls -la
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
